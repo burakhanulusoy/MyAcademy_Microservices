@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontend", "Frontend", "{00AC1822-4377-45AD-B06D-59496B84CC92}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IdentityServer", "IdentityServer", "{11536F32-3A87-42D5-83F5-B54033034F53}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Basket", "Basket", "{1F5C5ADE-C667-4DE2-822C-9F59D3C6114C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{807522C6-0D90-465A-AB23-5A75D95DB0D3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Discount", "Discount", "{58676877-08F6-4457-A48B-66963C90013C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Order", "Order", "{099F53B7-1AF2-4CEB-B180-8981BB98A022}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Cargo", "Cargo", "{578CBE7F-88BA-42A6-A9E5-A7BCD8AA2A78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Catalog", "Services\Catalog\ECommerce.Catalog\ECommerce.Catalog.csproj", "{50B105D0-7BFD-4CA8-AFF9-D3479CFED50B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{B13CB6D0-555B-4970-B7EC-324913E48600}"
+	ProjectSection(SolutionItems) = preProject
+		Ports.txt = Ports.txt
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50B105D0-7BFD-4CA8-AFF9-D3479CFED50B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50B105D0-7BFD-4CA8-AFF9-D3479CFED50B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50B105D0-7BFD-4CA8-AFF9-D3479CFED50B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50B105D0-7BFD-4CA8-AFF9-D3479CFED50B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1F5C5ADE-C667-4DE2-822C-9F59D3C6114C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{807522C6-0D90-465A-AB23-5A75D95DB0D3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{58676877-08F6-4457-A48B-66963C90013C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{099F53B7-1AF2-4CEB-B180-8981BB98A022} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{578CBE7F-88BA-42A6-A9E5-A7BCD8AA2A78} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{50B105D0-7BFD-4CA8-AFF9-D3479CFED50B} = {807522C6-0D90-465A-AB23-5A75D95DB0D3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {459770ED-2796-4BF3-9FF3-778E48AD271C}
+	EndGlobalSection
+EndGlobal
