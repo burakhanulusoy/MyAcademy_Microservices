@@ -2,9 +2,7 @@
 using ECommerce.Catalog.Entities;
 using ECommerce.Catalog.Repositories.CategoryRepositories;
 using Mapster;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using System.Threading.Tasks;
 
 namespace ECommerce.Catalog.Controllers
 {
@@ -65,7 +63,9 @@ namespace ECommerce.Catalog.Controllers
 
         }
 
-
+     
+        
+        
         [HttpPut]
         public async Task<IActionResult> Update(UpdateCategoryDto dto)
         {
