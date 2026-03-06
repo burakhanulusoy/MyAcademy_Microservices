@@ -40,6 +40,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Order.Persistance
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Order.API", "Services\Order\Presentation\ECommerce.Order.API\ECommerce.Order.API.csproj", "{E0AB6B36-BF42-4D3D-9EAB-872C7F5083AA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.IdentityServer", "IdentityServer\ECommerce.IdentityServer\ECommerce.IdentityServer.csproj", "{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -66,6 +68,10 @@ Global
 		{E0AB6B36-BF42-4D3D-9EAB-872C7F5083AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E0AB6B36-BF42-4D3D-9EAB-872C7F5083AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E0AB6B36-BF42-4D3D-9EAB-872C7F5083AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -84,6 +90,7 @@ Global
 		{C896FDCD-F422-4556-8B9F-7FDA46BE5DCB} = {5654ADEC-2345-4274-8846-08E9D1C8AF67}
 		{C628C053-AAF4-4D91-B1C5-4FB52281662E} = {58117CEC-1E51-4BFB-A8BF-2EEF6DC88D61}
 		{E0AB6B36-BF42-4D3D-9EAB-872C7F5083AA} = {33573E5F-835D-4CA7-BF04-D271233BA313}
+		{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5} = {11536F32-3A87-42D5-83F5-B54033034F53}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {459770ED-2796-4BF3-9FF3-778E48AD271C}
