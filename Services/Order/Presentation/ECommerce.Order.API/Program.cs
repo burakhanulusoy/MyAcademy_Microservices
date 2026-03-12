@@ -1,5 +1,7 @@
 using ECommerce.Order.Application.Extensions;
 using ECommerce.Order.Persistance.Extensions;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Mvc.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,9 +16,26 @@ builder.Services.AddPersitence(builder.Configuration)
 
 
 
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJwtBearer(opt =>
+{
 
-builder.Services.AddControllers();
+    opt.Authority = builder.Configuration["IdentityServerUrl"];
+
+    opt.Audience = "OrderResource";
+
+
+});
+
+
+builder.Services.AddControllers(opt =>
+{
+
+    opt.Filters.Add(new AuthorizeFilter());
+
+});
+
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -30,6 +49,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseAuthentication();
 
 app.UseAuthorization();
 

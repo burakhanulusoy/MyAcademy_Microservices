@@ -25,9 +25,17 @@ namespace ECommerce.IdentityServer
             {
                 Scopes={"OrderFullPermission"}
 
+            },
+
+
+
+            new ApiResource("BasketResource")
+            {
+                Scopes={"BasketFullPermission"}
+
             }
 
-           
+
 
 
         };
@@ -55,6 +63,7 @@ namespace ECommerce.IdentityServer
                 new ApiScope("CatalogFullPermission","Full Authorozitoin For Catalog Operations"),
                 new ApiScope("CatalogReadPermission","read Authorozitoin For Catalog Operations"),
                 new ApiScope("OrderFullPermission","Full Authorozitoin For order Operations"),
+                new ApiScope("BasketFullPermission","Full Authorozitoin For Basket Operations"),
                 new ApiScope(IdentityServerConstants.LocalApi.ScopeName)
 
 
@@ -95,6 +104,7 @@ namespace ECommerce.IdentityServer
                     ClientSecrets = {new Secret("ecommercesecret".Sha256())},
                     AllowedScopes = { "CatalogFullPermission",
                                        "OrderFullPermission",
+                                       "BasketFullPermission",
                                        IdentityServerConstants.StandardScopes.OpenId,
                                        IdentityServerConstants.StandardScopes.Email,
                                        IdentityServerConstants.StandardScopes.Profile,

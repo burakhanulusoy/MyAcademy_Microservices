@@ -44,6 +44,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.IdentityServer", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Basket", "Services\Basket\ECommerce.Basket\ECommerce.Basket.csproj", "{FBF10EAE-C916-4E85-9737-1EFFCB44939A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Dicount.Entity", "Services\Discount\ECommerce.Dicount.Entity\ECommerce.Dicount.Entity.csproj", "{DC6B77A2-11CA-4098-B0A9-74A74740A092}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Discount.DataAccess", "Services\Discount\ECommerce.Discount.DataAccess\ECommerce.Discount.DataAccess.csproj", "{934E9F49-7680-422A-BAB9-9069A0315CDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerce.Discount.Business", "Services\Discount\ECommerce.Discount.Business\ECommerce.Discount.Business.csproj", "{94144A39-39C0-4926-AAC9-8499C6187233}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EComerce.Discount.API", "Services\Discount\EComerce.Discount.API\EComerce.Discount.API.csproj", "{63A0BE0C-5A02-447B-864C-A5006D6B3298}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -78,6 +86,22 @@ Global
 		{FBF10EAE-C916-4E85-9737-1EFFCB44939A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FBF10EAE-C916-4E85-9737-1EFFCB44939A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FBF10EAE-C916-4E85-9737-1EFFCB44939A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC6B77A2-11CA-4098-B0A9-74A74740A092}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC6B77A2-11CA-4098-B0A9-74A74740A092}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC6B77A2-11CA-4098-B0A9-74A74740A092}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC6B77A2-11CA-4098-B0A9-74A74740A092}.Release|Any CPU.Build.0 = Release|Any CPU
+		{934E9F49-7680-422A-BAB9-9069A0315CDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{934E9F49-7680-422A-BAB9-9069A0315CDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{934E9F49-7680-422A-BAB9-9069A0315CDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{934E9F49-7680-422A-BAB9-9069A0315CDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94144A39-39C0-4926-AAC9-8499C6187233}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94144A39-39C0-4926-AAC9-8499C6187233}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94144A39-39C0-4926-AAC9-8499C6187233}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94144A39-39C0-4926-AAC9-8499C6187233}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63A0BE0C-5A02-447B-864C-A5006D6B3298}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63A0BE0C-5A02-447B-864C-A5006D6B3298}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63A0BE0C-5A02-447B-864C-A5006D6B3298}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63A0BE0C-5A02-447B-864C-A5006D6B3298}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -98,6 +122,10 @@ Global
 		{E0AB6B36-BF42-4D3D-9EAB-872C7F5083AA} = {33573E5F-835D-4CA7-BF04-D271233BA313}
 		{7A59FE07-7EDD-DA0B-6465-363AE1E5CEC5} = {11536F32-3A87-42D5-83F5-B54033034F53}
 		{FBF10EAE-C916-4E85-9737-1EFFCB44939A} = {1F5C5ADE-C667-4DE2-822C-9F59D3C6114C}
+		{DC6B77A2-11CA-4098-B0A9-74A74740A092} = {58676877-08F6-4457-A48B-66963C90013C}
+		{934E9F49-7680-422A-BAB9-9069A0315CDD} = {58676877-08F6-4457-A48B-66963C90013C}
+		{94144A39-39C0-4926-AAC9-8499C6187233} = {58676877-08F6-4457-A48B-66963C90013C}
+		{63A0BE0C-5A02-447B-864C-A5006D6B3298} = {58676877-08F6-4457-A48B-66963C90013C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {459770ED-2796-4BF3-9FF3-778E48AD271C}

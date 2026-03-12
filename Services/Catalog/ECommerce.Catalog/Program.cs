@@ -37,7 +37,7 @@ builder.Services.AddSingleton<IDatabaseSettings>(sp=>
 
 });
 
-;
+
 
 
 
